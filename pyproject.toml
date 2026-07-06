@@ -1,0 +1,25 @@
+[project]
+name = "concept-probes"
+version = "0.1.0"
+description = "Concept datasets and linear probes for LLM activations, batteries included"
+readme = "README.md"
+authors = [
+    { name = "Joshua Fonseca", email = "jerseyfonseca@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "matplotlib>=3.10.0",
+    "numpy>=2.0.0",
+    "scikit-learn>=1.5.0",
+    "torch>=2.4.0",
+    "transformers>=4.44.0",
+]
+
+[build-system]
+requires = ["uv_build>=0.9.26,<0.10.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=8.0.0",
+]
