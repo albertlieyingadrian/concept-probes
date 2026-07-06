@@ -6,6 +6,15 @@ readme = "README.md"
 authors = [
     { name = "Joshua Fonseca", email = "jerseyfonseca@gmail.com" }
 ]
+license = "MIT"
+license-files = ["LICENSE"]
+keywords = ["interpretability", "linear-probes", "llm", "activations", "concepts"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Science/Research",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
 requires-python = ">=3.12"
 dependencies = [
     "matplotlib>=3.10.0",
@@ -23,3 +32,8 @@ build-backend = "uv_build"
 dev = [
     "pytest>=8.0.0",
 ]
+
+[project.urls]
+Homepage = "https://github.com/vuciv/concept-probes"
+Repository = "https://github.com/vuciv/concept-probes"
+Issues = "https://github.com/vuciv/concept-probes/issues"
