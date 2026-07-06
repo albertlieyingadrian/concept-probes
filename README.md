@@ -1,6 +1,10 @@
 # concept-probes
 
 Concept datasets and linear probes for LLM activations, batteries included.
+
+```bash
+pip install concept-probes   # or: uv add concept-probes
+```
 Load a curated contrast-pair dataset, train probes across a layer sweep in
 one call, pick the best layer, and score or trace anything:
 
